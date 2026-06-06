@@ -1,0 +1,61 @@
+GET http://localhost:3000/
+authorization : bearer eyJhbGciOiJIUzI1NiJ9.bW9kaQ.qCiLVY0hoCmRFYG0bit8nFo56QfKXEP1OmcKBGFULtA
+
+
+
+POST http://localhost:3000/register/
+content-Type:application/json 
+{
+  "username": "modi1",
+  "password": "modiji1",
+  "name": "Adam Richard",
+  "gender": "male"
+}
+
+
+POST http://localhost:3000/login/
+content-Type:application/json 
+{
+  "username":"JoeBiden",
+  "password":"biden@123"
+}
+
+GET http://localhost:3000/user/tweets/feed/
+authorization : bearer eyJhbGciOiJIUzI1NiJ9.Sm9lQmlkZW4.uyrYBrcC34Lpv5gcaXQCCWJHjUwkmTy-pLlSh4QYG4M
+
+GET http://localhost:3000/user/following/
+authorization : bearer eyJhbGciOiJIUzI1NiJ9.Sm9lQmlkZW4.uyrYBrcC34Lpv5gcaXQCCWJHjUwkmTy-pLlSh4QYG4M
+
+
+GET http://localhost:3000/user/followers/
+authorization : bearer eyJhbGciOiJIUzI1NiJ9.Sm9lQmlkZW4.uyrYBrcC34Lpv5gcaXQCCWJHjUwkmTy-pLlSh4QYG4M
+
+
+GET http://localhost:3000/tweets/1/
+authorization : bearer eyJhbGciOiJIUzI1NiJ9.Sm9lQmlkZW4.uyrYBrcC34Lpv5gcaXQCCWJHjUwkmTy-pLlSh4QYG4M
+
+
+GET http://localhost:3000/tweets/1/likes/
+authorization : bearer eyJhbGciOiJIUzI1NiJ9.Sm9lQmlkZW4.uyrYBrcC34Lpv5gcaXQCCWJHjUwkmTy-pLlSh4QYG4M
+
+
+GET http://localhost:3000/tweets/1/replies/
+authorization : bearer eyJhbGciOiJIUzI1NiJ9.Sm9lQmlkZW4.uyrYBrcC34Lpv5gcaXQCCWJHjUwkmTy-pLlSh4QYG4M
+
+
+GET http://localhost:3000/user/tweets/
+authorization : bearer eyJhbGciOiJIUzI1NiJ9.Sm9lQmlkZW4.uyrYBrcC34Lpv5gcaXQCCWJHjUwkmTy-pLlSh4QYG4M
+
+
+
+POST http://localhost:3000/user/tweets/
+authorization : bearer eyJhbGciOiJIUzI1NiJ9.Sm9lQmlkZW4.uyrYBrcC34Lpv5gcaXQCCWJHjUwkmTy-pLlSh4QYG4M
+content-Type:application/json
+{
+   "tweet": "The Mornings..."
+}
+
+
+
+DELETE http://localhost:3000/tweets/1/
+authorization : bearer eyJhbGciOiJIUzI1NiJ9.Sm9lQmlkZW4.uyrYBrcC34Lpv5gcaXQCCWJHjUwkmTy-pLlSh4QYG4M
